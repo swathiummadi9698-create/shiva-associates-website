@@ -1,0 +1,403 @@
+
+/* STEP 8 - SHIVA ASSOCIATES WEBSITE DESIGN */
+
+/* 1. Basic settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333333;
+    background: #ffffff;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* 2. Header and navigation */
+header {
+    background: #102b50;
+    padding: 18px 7%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #ffffff;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #f5a623;
+}
+
+.nav-button,
+.main-button {
+    display: inline-block;
+    background: #f5a623;
+    color: #102b50;
+    padding: 12px 22px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-button:hover,
+.main-button:hover {
+    background: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* 3. Home / Hero section */
+.hero {
+    min-height: 560px;
+    display: flex;
+    align-items: center;
+    padding: 80px 8%;
+    background: linear-gradient(120deg, #eaf3fc, #ffffff);
+}
+
+.hero-content {
+    max-width: 720px;
+}
+
+.subtitle {
+    color: #d88912;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    color: #102b50;
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.hero-content > p:not(.subtitle) {
+    color: #555555;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+.main-button {
+    margin-right: 10px;
+}
+
+.secondary-button {
+    display: inline-block;
+    color: #102b50;
+    border: 2px solid #102b50;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.secondary-button:hover {
+    background: #102b50;
+    color: #ffffff;
+}
+
+/* 4. About section */
+.about {
+    padding: 85px 10%;
+    text-align: center;
+    background: #ffffff;
+}
+
+.about h2,
+.services h2,
+.why-us h2,
+.contact h2 {
+    color: #102b50;
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.about h2 span,
+.services h2 span,
+.why-us h2 span,
+.contact h2 span {
+    color: #e99a20;
+}
+
+.about h3 {
+    color: #102b50;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 850px;
+    margin: 0 auto 15px;
+    color: #555555;
+    line-height: 1.9;
+}
+
+.about ul {
+    display: inline-block;
+    text-align: left;
+    margin-top: 20px;
+    list-style: none;
+}
+
+.about li {
+    margin: 10px 0;
+    color: #444444;
+}
+
+/* 5. Services section */
+.services {
+    padding: 85px 7%;
+    text-align: center;
+    background: #f3f6fa;
+}
+
+.section-description {
+    color: #666666;
+    margin-bottom: 40px;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.service-card {
+    background: #ffffff;
+    padding: 32px 24px;
+    border-radius: 10px;
+    border: 1px solid #e8edf3;
+    box-shadow: 0 5px 18px rgba(16, 43, 80, 0.08);
+    text-align: left;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(16, 43, 80, 0.15);
+}
+
+.service-card h3 {
+    color: #102b50;
+    font-size: 19px;
+    margin-bottom: 13px;
+}
+
+.service-card p {
+    color: #666666;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* 6. Why Choose Us section */
+.why-us {
+    padding: 85px 7%;
+    text-align: center;
+    background: #ffffff;
+}
+
+.why-us > h3 {
+    color: #555555;
+    font-size: 20px;
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+
+/* 7. Contact section */
+.contact {
+    padding: 85px 8%;
+    text-align: center;
+    background: #f3f6fa;
+}
+
+.contact > p {
+    color: #666666;
+    margin-bottom: 25px;
+}
+
+.contact-details {
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.contact-details p {
+    margin: 12px 0;
+    line-height: 1.8;
+}
+
+.contact h3 {
+    color: #102b50;
+    margin-top: 30px;
+    font-size: 23px;
+}
+
+/* 8. Enquiry form */
+.contact form {
+    max-width: 550px;
+    margin: 25px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact input,
+.contact select,
+.contact textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #d5dce5;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+}
+
+.contact textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.contact input:focus,
+.contact select:focus,
+.contact textarea:focus {
+    outline: 2px solid #f5a623;
+    border-color: #f5a623;
+}
+
+.contact button {
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    background: #102b50;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact button:hover {
+    background: #e99a20;
+    color: #102b50;
+}
+
+/* 9. Footer */
+footer {
+    background: #102b50;
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 8%;
+    line-height: 2;
+}
+
+footer h3 {
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+footer p {
+    color: #e0e7f0;
+    margin: 5px 0;
+}
+
+/* 10. Mobile and tablet design */
+@media (max-width: 900px) {
+    .service-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 18px 5%;
+    }
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 60px 7%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-content > p:not(.subtitle) {
+        font-size: 15px;
+    }
+
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+
+    .about,
+    .services,
+    .why-us,
+    .contact {
+        padding: 60px 7%;
+    }
+
+    .about h2,
+    .services h2,
+    .why-us h2,
+    .contact h2 {
+        font-size: 28px;
+    }
+
+    .nav-button {
+        display: none;
+    }
+}
